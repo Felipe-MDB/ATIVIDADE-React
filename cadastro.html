@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="author" content="Seu Nome Aqui">
+  <title>Cadastro e Mídias - Segunda Página</title>
+</head>
+<body>
+
+  <!-- CABEÇALHO DO SITE -->
+  <header>
+    <h1>Área de Cadastro e Mídias</h1>
+    <nav aria-label="Menu principal de navegação">
+      <a href="index.html">Voltar para o Início (Página 1)</a> |
+      <a href="cadastro.html">Cadastro</a>
+    </nav>
+  </header>
+
+  <main>
+    <div class="sections">
+
+      <!-- Seção 01: Galeria de Imagens Otimizadas -->
+      <section aria-labelledby="titulo-galeria">
+        <h2 id="titulo-galeria">Galeria de Imagens</h2>
+        
+        <!-- Link envolvendo Imagem -->
+        <a href="https://onrender.com">
+            <img src="https://imgur.com" alt="Logotipo do Blog Pessoal">
+        </a>
+
+        <!-- Imagem com link do YouTube -->
+        <div>
+            <img width="4%" src="https://imgur.com" title="source: imgur.com" alt="Ícone de vídeo" />
+            <a href="https://youtu.be" target="_blank" rel="noopener noreferrer">Imagens no Design (6:54)</a>
+        </div>
+
+        <!-- Imagens Comparativas e Gráfico de SEO -->
+        <p><img src="https://imgur.com" title="source: imgur.com" alt="Imagem em Alta Resolução" /></p>
+        <p><img src="https://imgur.com" title="source: imgur.com" alt="Imagem em Baixa Resolução" /></p>
+        <p><img src="https://imgur.com" title="source: imgur.com" alt="Gráfico explicativo sobre a importância do SEO" /></p>
+        <p><img src="seo-grafico.png" alt="Gráfico mostrando o crescimento do SEO"></p>
+      </section>
+
+      <!-- Seção 02: Formulários e Validação com Atributos ARIA -->
+      <section aria-labelledby="titulo-formulario">
+        <h2 id="titulo-formulario">Área de Interação e Cadastro</h2>
+
+        <!-- Exemplo 01: Formulário de Contato com POST -->
+        <form action="https://formsubmit.co" method="POST">
+            <label for="nome">Nome:</label>
+            <input type="text" name="nome" id="nome" placeholder="Digite o seu nome">
+
+            <label for="usuario">Usuário:</label>
+            <input type="text" name="usuario" id="usuario" placeholder="Seu nome de usuário">
+        </form>
+
+        <!-- Componente Customizado Acessível com ARIA -->
+        <div role="button" aria-label="Fechar menu" tabindex="0">X</div>
+
+        <!-- Exemplo 02: Validação de E-mail com Mapeamento ARIA -->
+        <form>
+            <label for="email">E-mail</label>
+            <input 
+                type="email"
+                id="email"
+                aria-label="Campo de e-mail"
+                aria-describedby="emailHelp"
+                aria-required="true"
+            >
+            <p id="emailHelp">Informe um e-mail válido.</p>
+            
+            <div role="alert" style="color: red;">
+                Campo obrigatório.
+            </div>
+        </form>
+      </section>
+
+      <!-- Seção 03: Reprodutores de Áudio Nativos -->
+      <section aria-labelledby="titulo-midia">
+        <h2 id="titulo-midia">Players de Áudio Nativos</h2>
+        <audio src="audio.mp3"></audio>
+        <audio src="audio.mp3" controls></audio>
+        <audio src="audio.mp3" controls type="audio/mpeg"></audio>
+        <audio src="audio.mp3" controls autoplay></audio>
+        <audio src="audio.mp3" controls autoplay loop></audio>
+      </section>
+
+    </div>
+  </main>
+
+  <footer>
+    <p>&copy; 2025 - Todos os direitos reservados.</p>
+  </footer>
+
+</body>
+</html>
